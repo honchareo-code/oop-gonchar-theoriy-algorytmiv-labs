@@ -1,5 +1,5 @@
 /*
-Student Z-25-VT: [Gonchar Eduard]
+Student Z-25-VT: Gonchar Eduard
 Task: Use the Facade pattern to control a house alarm, air conditioner, and TV
 with simple leave-home and come-home operations.
 Source: Lab 4 handout, Appendix A, Figure A.1; modified with ChatGPT:

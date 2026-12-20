@@ -64,7 +64,9 @@ protected:
         }
 
         const int chances = movesCount > 199 ? 199 : movesCount;
-        const int randomValue = std::rand() % 200;
+        const int randomValue = static_cast<int>(
+            static_cast<double>(std::rand()) /
+            (static_cast<double>(RAND_MAX) + 1.0) * 4000.0);
         if (randomValue < chances) {
             playerWon = player;
         }
@@ -95,7 +97,9 @@ protected:
         }
 
         const int chances = movesCount > 99 ? 99 : movesCount;
-        const int randomValue = std::rand() % 100;
+        const int randomValue = static_cast<int>(
+            static_cast<double>(std::rand()) /
+            (static_cast<double>(RAND_MAX) + 1.0) * 700.0);
         if (randomValue < chances) {
             playerWon = player;
         }
